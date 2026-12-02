@@ -18,24 +18,6 @@ Description: PlayLearn - educational video platform
 
 Package: playlearn
 Architecture: amd64
-Version: 1.0.5-99
-Priority: optional
-Section: education
-Maintainer: NovaSoft Technologies <dev@novasoftcorp.com>
-Installed-Size: 44644
-Depends: libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libblkid1, liblzma5, libmpv2, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-good
-Filename: pool/main/p/playlearn/playlearn_1.0.5-99_amd64.deb
-Size: 17409474
-MD5sum: d0545ff54338bc113449db9fd64666e7
-SHA1: 2e8ee930e77f4c4247a609163d4e48f254ae371e
-SHA256: 72979a0ae3e5785a2e6ea69d4afa5abf9f9c0e01f906f9f4079208be026fc89e
-SHA512: 98f0a871a5fedf777d1caac5598f15cfdb5f9ea6c26223fc40e215b0fb1ddb828a1df8a53518fe689e14f50281c9c43ee64f224eeda543ff2485db2d72568c1f
-Homepage: https://playinglearn.com
-Description: PlayLearn - educational video platform
- Learning platform with courses, videos, exams and live classes.
-
-Package: playlearn
-Architecture: amd64
 Version: 1.0.7-147
 Priority: optional
 Section: education
@@ -48,6 +30,24 @@ MD5sum: 779d191b109d9eb257e8bf2d52f8d0a0
 SHA1: a922fb9ae192718384a9afc33b6863a11dabafc7
 SHA256: d7bd87c1933ce7399a8f3d9caa335d44adbc8a7511811a91fe5c285702c2a328
 SHA512: 63f62bf991b09e8803cded475b1ffdba0812c756660de4b0ea8bae2495d53ac75cc3ea3d4d35bfd7c8f63e7f103196a1f415206e24f6e5ccffd8787d00f19ff3
+Homepage: https://playinglearn.com
+Description: PlayLearn - educational video platform
+ Learning platform with courses, videos, exams and live classes.
+
+Package: playlearn
+Architecture: amd64
+Version: 1.0.8-148
+Priority: optional
+Section: education
+Maintainer: NovaSoft Technologies <dev@novasoftcorp.com>
+Installed-Size: 44668
+Depends: libgtk-3-0t64 | libgtk-3-0, libglib2.0-0t64 | libglib2.0-0, libblkid1, liblzma5, libmpv2, libgstreamer1.0-0, libgstreamer-plugins-base1.0-0, gstreamer1.0-plugins-good
+Filename: pool/main/p/playlearn/playlearn_1.0.8-148_amd64.deb
+Size: 17410738
+MD5sum: 1c0b3173c798cc64627951c0f9d99eb6
+SHA1: 878a3639548712fad792137929e87ad242e89ea2
+SHA256: c87c843b0d6b5fb768f0fd69421278ae668e1fcbc317d6114552c24c22dda7f8
+SHA512: bc843b70ee94318dd58047fff5a961407903f5c633419ad1d92df84c0fdf0640cc3571966c4c1758c84198299150687167618fda47857862b8bc753971286fda
 Homepage: https://playinglearn.com
 Description: PlayLearn - educational video platform
  Learning platform with courses, videos, exams and live classes.

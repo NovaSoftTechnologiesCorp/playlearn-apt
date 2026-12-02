@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 01 Dec 2026 15:00:29 +0000
+Date: Wed, 02 Dec 2026 16:19:37 +0000
 Description: PlayLearn para Linux
 Label: PlayLearn
 Origin: PlayLearn
 Suite: stable
 MD5Sum:
- cde9c51a7b90756e4e93cd3b8448aac4              176 Release
- cc49d9dec1b5c8c06895da024c29f92e             2635 main/binary-amd64/Packages
- 6ed5310be1166c2dae7c9a41e5c13513              968 main/binary-amd64/Packages.gz
+ 40c3fde8e9489716eb1958ef25153ecb              176 Release
+ a26e97c9138c3ed22077792387704cc2             2637 main/binary-amd64/Packages
+ e890e6d69cad8f394b9927c97cc11d01              970 main/binary-amd64/Packages.gz
 SHA1:
- 775c6f6690d4b13f7c925275d720b507f4eea4be              176 Release
- 943b64b589299de38eb7ee79ca32f76579a52001             2635 main/binary-amd64/Packages
- 8cc41a75b7e07d91a99e4b558acad6a7b92ef134              968 main/binary-amd64/Packages.gz
+ ece7e5c821352c3c77280257e5acf6450537c962              176 Release
+ 5e7b8f196046abe8bbc9adc765223039532bb7b6             2637 main/binary-amd64/Packages
+ 1a0c08c3a27da05905111cd5d5ff5e631c5caf65              970 main/binary-amd64/Packages.gz
 SHA256:
- 1240ec2a9d4b797cb3974dac26ba96e64f67c840e5611aa91d0d644f77ca84fe              176 Release
- 88aab391de05b600279ae36a607b3a419d10b25a1c921a0106f5a290ab789b14             2635 main/binary-amd64/Packages
- ccae1dd407326260b34f63df50cee669432a57b675de318b3f6ccb2bef1f70c5              968 main/binary-amd64/Packages.gz
+ a3790426175248222c971e0cf45dd790f63872f969d5c2619a0adc5cbda18e1e              176 Release
+ 07b5818d8c27855793a08438785e15030974d169de867248b45c69c9fc05d0c8             2637 main/binary-amd64/Packages
+ 0103a52f3932e3ca654e5b82c63940079aa3d3c4688f2b14a5b653f33c9be237              970 main/binary-amd64/Packages.gz
 SHA512:
- ebb48ae165efddfc9261601ed3d30d8d1facd10def9f7dbdc80411b035af300bff5d71610a0c9349a57ae1f4cda612f977e946d2659358c58893812293ae9976              176 Release
- 0e63ae3ccd2282d7704a8dfd4cc85f55e641c60b09cb817c74ee388cf2c0bc829bdb6e0b6f4aceaa9ace5a2a31b839a5f4b34e665251c112c95ffb02ee5c0c75             2635 main/binary-amd64/Packages
- d49ff1beb6b00b87ca6737f6e423ef6f7580258e536e55205b81bede94596228c549bb0dac08450b92583047a52b97d9835009b9877e46b7f19bc1ea8c667c00              968 main/binary-amd64/Packages.gz
+ 15910d7897b36c45672c5cf76bb432541c586fbcf566d9604012656c3ca51478ed91b97fbcffb7ac04743fe0a1fbe15d828a7d2c0e87ee9cb9b034e75c5e0482              176 Release
+ 59f86e9ca9feb33d294f32c9e8e13f061fc5430a17d7baf45f968100cc49f3b3a1a048064fc926ae303370161cbb78db3bc7abea25ab79cd094b43d828525c05             2637 main/binary-amd64/Packages
+ d58f06423a220e67c35f899d5e27cc7f80ba10460b83e882a013354a671315319814d67fbdc2625dfb02e17de7292082e144b16ac294d4b0d3e8a6792d378af7              970 main/binary-amd64/Packages.gz
